@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c1250">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dạy học STEM trong từng tiết học">
+  <meta property="og:description" content="Kế hoạch bài dạy, phiếu học tập và rubric STEM.">
+  <title>Dạy học STEM trong từng tiết học</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="topbar">
+  <a class="brand" href="#top">STEM · Tên trường</a>
+  <button id="menuBtn" class="menu-btn" aria-expanded="false">☰ Mục lục</button>
+  <nav id="menu">
+    <a href="#tiet-stem">Các tiết STEM</a>
+    <a href="#stem-la-gi">STEM là gì</a>
+    <a href="#quy-trinh">Quy trình</a>
+    <a href="#mot-tiet">Tiết 45′</a>
+    <a href="#tieu-chi">Tiêu chí</a>
+    <a href="#thiet-ke">Khung bài</a>
+    <a href="#ban-tinh">Bàn tính</a>
+    <a href="#tai-lieu">Tài liệu</a>
+    <a href="#tu-kiem">Tự kiểm</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Chuyên đề dạy học STEM · Năm học 2026–2027</p>
+      <h1>Dạy học STEM trong từng tiết học</h1>
+      <p class="lead">Trường THCS [Tên trường] chia sẻ cách đưa STEM vào bài học hằng ngày: có kế hoạch bài dạy, phiếu học tập và tiêu chí đánh giá.</p>
+      <p>
+        <a class="btn btn-accent" href="#mot-tiet">Xem một tiết mẫu</a>
+        <a class="btn btn-ghost" href="#tiet-stem">Các tiết STEM của trường</a>
+      </p>
+    </div>
+    <figure class="shape-box">
+      <svg id="rhombus" viewBox="0 0 320 320" role="img" aria-label="Hình thoi thay đổi được góc A">
+        <polygon id="poly"></polygon>
+        <line id="diagAC"></line>
+        <line id="diagBD"></line>
+        <circle id="handle" r="11"></circle>
+        <text id="tA">A</text><text id="tB">B</text><text id="tC">C</text><text id="tD">D</text>
+      </svg>
+      <input id="angle" type="range" min="30" max="150" value="60" aria-label="Góc A">
+      <figcaption id="angleText"></figcaption>
+    </figure>
+  </div>
+  <div class="wrap questions">
+    <a href="#stem-la-gi">STEM là gì?</a>
+    <a href="#mot-tiet">Dạy một tiết thế nào?</a>
+    <a href="#tieu-chi">Chấm sản phẩm ra sao?</a>
+    <a href="#thiet-ke">Bắt đầu từ đâu?</a>
+  </div>
+</section>
+
+<section class="wrap stats">
+  <div><b id="statLessons">0</b><span>bài dạy STEM</span></div>
+  <div><b id="statSubjects">0</b><span>môn học</span></div>
+  <div><b id="statGrades">0</b><span>khối lớp</span></div>
+  <div><b data-count="20">0</b><span>giáo viên (số mẫu)</span></div>
+</section>
+
+<main class="wrap">
+
+  <section id="tiet-stem">
+    <h2>Các tiết STEM của trường</h2>
+    <div class="chips" id="subjectFilter"></div>
+    <div class="chips" id="gradeFilter"></div>
+    <div class="grid" id="lessonGrid"></div>
+  </section>
+
+  <section id="stem-la-gi">
+    <h2>STEM là gì trong nhà trường</h2>
+    <p>STEM gắn Khoa học, Công nghệ, Kĩ thuật và Toán để giải quyết một vấn đề thực tế. Có ba hình thức thường gặp:</p>
+    <div class="grid">
+      <article class="card"><h3>Bài học STEM</h3><p>Dạy ngay trong môn học, bám sát yêu cầu cần đạt.</p></article>
+      <article class="card"><h3>Hoạt động trải nghiệm</h3><p>Câu lạc bộ, ngày hội, dự án theo sở thích của học sinh.</p></article>
+      <article class="card"><h3>Nghiên cứu khoa học</h3><p>Nhóm học sinh theo đuổi một đề tài trong thời gian dài.</p></article>
+    </div>
+  </section>
+
+  <section id="quy-trinh">
+    <h2>Xây dựng bài học STEM qua 4 bước</h2>
+    <ol class="steps">
+      <li><b>Chọn nội dung</b><span>Tìm kiến thức trong chương trình có ứng dụng rõ ràng.</span></li>
+      <li><b>Nêu vấn đề</b><span>Đặt tình huống thực tế gần gũi với học sinh.</span></li>
+      <li><b>Đặt tiêu chí</b><span>Ghi rõ sản phẩm phải đạt được điều gì, đo bằng gì.</span></li>
+      <li><b>Thiết kế hoạt động</b><span>Sắp xếp thời gian, vật liệu, phiếu học tập.</span></li>
+    </ol>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Hoạt động</th><th>Học sinh làm gì</th><th>Sản phẩm</th></tr>
+        <tr><td>1. Xác định vấn đề</td><td>Đọc tình huống, nêu yêu cầu</td><td>Bảng tiêu chí</td></tr>
+        <tr><td>2. Kiến thức nền, đề xuất giải pháp</td><td>Học kiến thức mới, phác ý tưởng</td><td>Phiếu học tập</td></tr>
+        <tr><td>3. Lựa chọn giải pháp</td><td>Trình bày, phản biện, chốt phương án</td><td>Bản vẽ</td></tr>
+        <tr><td>4. Chế tạo, thử nghiệm</td><td>Làm, đo, sửa</td><td>Mô hình</td></tr>
+        <tr><td>5. Chia sẻ, điều chỉnh</td><td>Báo cáo, nhận xét chéo</td><td>Bản cải tiến</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="mot-tiet">
+    <h2>Một tiết STEM 45 phút</h2>
+    <div class="timeline">
+      <div style="flex:5"><b>5′</b>Vấn đề</div>
+      <div style="flex:10"><b>10′</b>Kiến thức</div>
+      <div style="flex:8"><b>8′</b>Giải pháp</div>
+      <div style="flex:15"><b>15′</b>Chế tạo</div>
+      <div style="flex:7"><b>7′</b>Chia sẻ</div>
+    </div>
+  </section>
+
+  <section id="tieu-chi">
+    <h2>Tiêu chí sản phẩm: mơ hồ và đo được</h2>
+    <div class="table-scroll">
+      <table>
+        <tr><th>Mơ hồ</th><th>Đo được</th></tr>
+        <tr><td>Diều đẹp</td><td>Hai đường chéo vuông góc, sai lệch không quá 2°</td></tr>
+        <tr><td>Hộp chắc chắn</td><td>Giữ được 500 g trong 1 phút</td></tr>
+        <tr><td>Tiết kiệm vật liệu</td><td>Dùng không quá 1 tờ bìa khổ A3</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="thiet-ke">
+    <h2>Tự lên khung bài học STEM</h2>
+    <div class="two-col">
+      <form id="planForm" class="card">
+        <label>Môn<select name="mon"><option>Toán</option><option>KHTN</option><option>Công nghệ</option><option>Tin học</option></select></label>
+        <label>Lớp<select name="lop"><option>6</option><option>7</option><option selected>8</option><option>9</option></select></label>
+        <label>Tên bài<input name="bai" placeholder="Hình thoi và hình vuông"></label>
+        <label>Vấn đề thực tế<input name="vande" placeholder="Làm diều cho ngày hội"></label>
+        <label>Sản phẩm<input name="sanpham" placeholder="Con diều hình thoi"></label>
+        <label>Tiêu chí<textarea name="tieuchi" rows="2" placeholder="Bay được 30 giây"></textarea></label>
+        <label>Số tiết<input name="sotiet" type="number" min="1" value="1"></label>
+      </form>
+      <div class="card">
+        <pre id="planOutput"></pre>
+        <button id="copyBtn" class="btn btn-accent" type="button">Sao chép</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="ban-tinh">
+    <h2>Bàn tính cho học sinh</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Diều hình thoi</h3>
+        <label>Đường chéo 1 (cm)<input id="d1" type="number" min="1" value="60"></label>
+        <label>Đường chéo 2 (cm)<input id="d2" type="number" min="1" value="40"></label>
+        <p class="result" id="kiteResult"></p>
+      </div>
+      <div class="card">
+        <h3>Hộp quà lập phương</h3>
+        <label>Cạnh hộp (cm)<input id="side" type="number" min="1" value="10"></label>
+        <label>Giấy dư để dán (%)<input id="extra" type="number" min="0" value="10"></label>
+        <p class="result" id="boxResult"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tai-lieu">
+    <h2>Tài liệu chia sẻ</h2>
+    <div class="grid">
+      <article class="card"><h3>Phiếu học tập mẫu</h3><p>Dùng cho hoạt động nhóm.</p>
+        <a class="btn btn-main" href="tai-lieu/phieu-hoc-tap-mau.docx" download>Word ↓</a></article>
+    </div>
+  </section>
+
+  <section id="tu-kiem">
+    <h2>Bảng tự kiểm trước khi lên lớp</h2>
+    <p><b id="checkCount">0/10</b> mục đã chuẩn bị</p>
+    <ul id="checklist" class="checklist"></ul>
+    <button id="clearBtn" class="btn btn-main" type="button">Bỏ đánh dấu</button>
+  </section>
+</main>
+
+<footer>
+  <p>Trường THCS [Tên trường] · Năm học 2026–2027</p>
+  <p>Người biên soạn: [Họ và tên]</p>
+</footer>
+
+<dialog id="lessonDialog">
+  <h3 id="dlgTitle"></h3>
+  <p id="dlgMeta"></p>
+  <p id="dlgBody"></p>
+  <form method="dialog"><button class="btn btn-main">Đóng</button></form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
